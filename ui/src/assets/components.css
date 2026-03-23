@@ -1,0 +1,129 @@
+.sidebar-header {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--n-border-color);
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sidebar-body {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebar-footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--n-border-color);
+}
+
+.theme-label {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  opacity: 0.7;
+}
+
+.server-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.server-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.server-item:hover {
+  background: var(--n-color-hover, rgba(0, 0, 0, 0.04));
+}
+
+.server-item.is-selected {
+  background: var(--n-color-hover, rgba(0, 0, 0, 0.08));
+}
+
+.server-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.server-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.server-name {
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.server-url {
+  font-size: 11px;
+  opacity: 0.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.remove-btn {
+  flex-shrink: 0;
+}
+
+.welcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 60vh;
+}
+
+.hint {
+  margin: 8px 0 16px;
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.dashboard-header {
+  margin-bottom: 20px;
+}
+
+.dashboard-server-url {
+  font-size: 13px;
+  opacity: 0.5;
+}
+
+.log-viewer {
+  max-height: 70vh;
+  overflow: auto;
+  background: var(--n-color);
+  border-radius: 4px;
+}
+
+.log-content {
+  margin: 0;
+  padding: 16px;
+  font-family: 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-all;
+}

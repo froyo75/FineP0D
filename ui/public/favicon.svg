@@ -1,0 +1,42 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#EEEDFE"/>
+
+  <!-- Scale factor: original icon spans ~x:100-226, y:10-130 → center ~(163,78), size ~126x120
+       We want to place it nicely centered in 512x512 with padding.
+       Scale by ~3.2, translate to center -->
+  <g transform="translate(256,256) scale(3.4) translate(-162,-78)">
+
+    <!-- Outer hex ring 1 (faint outline) -->
+    <polygon points="130,60 162,42 194,60 194,96 162,114 130,96" fill="none" stroke="#534AB7" stroke-width="1.5" opacity="0.4"/>
+    <!-- Outer hex ring 2 (filled very faint) -->
+    <polygon points="130,60 162,42 194,60 194,96 162,114 130,96" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5" opacity="0.3"/>
+    <!-- Inner hex fill -->
+    <polygon points="138,65 162,51 186,65 186,91 162,105 138,91" fill="#534AB7" opacity="0.15"/>
+
+    <!-- Main card -->
+    <rect x="146" y="64" width="32" height="24" rx="3" fill="#534AB7" opacity="0.95"/>
+    <!-- Card slots -->
+    <rect x="149" y="67" width="8" height="5" rx="1" fill="#AFA9EC" opacity="0.9"/>
+    <rect x="160" y="67" width="8" height="5" rx="1" fill="#AFA9EC" opacity="0.9"/>
+    <rect x="171" y="67" width="4" height="5" rx="1" fill="#AFA9EC" opacity="0.6"/>
+    <!-- Card lines -->
+    <rect x="149" y="74" width="26" height="2" rx="1" fill="#CCC9F8" opacity="0.6"/>
+    <rect x="149" y="78" width="20" height="2" rx="1" fill="#CCC9F8" opacity="0.45"/>
+
+    <!-- Connection dots (green) -->
+    <circle cx="130" cy="78" r="3" fill="#1D9E75"/>
+    <circle cx="194" cy="78" r="3" fill="#1D9E75"/>
+    <!-- Top dot -->
+    <circle cx="162" cy="42" r="3" fill="#1D9E75" opacity="0.8"/>
+
+    <!-- Dashed lines left/right -->
+    <line x1="133" y1="78" x2="145" y2="78" stroke="#534AB7" stroke-width="1" stroke-dasharray="3 2" opacity="0.6"/>
+    <line x1="179" y1="78" x2="191" y2="78" stroke="#534AB7" stroke-width="1" stroke-dasharray="3 2" opacity="0.6"/>
+    <!-- Dashed line top -->
+    <line x1="162" y1="45" x2="162" y2="63" stroke="#534AB7" stroke-width="1" stroke-dasharray="3 2" opacity="0.6"/>
+
+    <!-- Wave signal below -->
+    <path d="M138,100 Q142,95 146,100 Q150,105 154,100 Q158,95 162,100 Q166,105 170,100 Q174,95 178,100 Q182,105 186,100" fill="none" stroke="#534AB7" stroke-width="1.5" opacity="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.list-item:hover {
+  background: rgba(0, 0, 0, 0);
+  border-color: #e0e0e0;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.25);
+  border-color: #34d399;
+}
+
+.item-name {
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  flex: 1;
+  margin-right: 12px;
+}
+
+.config-badge {
+  font-size: 11px;
+  opacity: 0.75;
+  margin-left: 4px;
+}
+
+.empty-text {
+  text-align: center;
+  padding: 24px;
+  opacity: 0.5;
+  font-size: 13px;
+}
+
+.btn-fancy {
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: filter 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+.btn-fancy:hover {
+  filter: brightness(1.15);
+  transform: translateY(-1px);
+}
+
+.btn-fancy:active {
+  filter: brightness(0.95);
+  transform: translateY(0);
+}
+
+.btn-delete-outline {
+  --n-border-hover: 1px solid #d03050 !important;
+  --n-border-pressed: 1px solid #d03050 !important;
+  --n-text-color: rgba(252, 0, 50, 0.76) !important;
+  --n-text-color-hover: #d03050 !important;
+  --n-text-color-pressed: #d03050 !important;
+  --n-ripple-color: transparent !important;
+  border: 1px solid !important;
+  background: transparent !important;
+  border-radius: 6px;
+  font-weight: 600;
+  box-shadow: none !important;
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-delete-outline:hover {
+  color: #d03050 !important;
+  background: transparent !important;
+}
+
+.btn-delete-outline:focus,
+.btn-delete-outline:focus-visible,
+.btn-delete-outline:active {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.status-wheel {
+  display: inline-block;
+  margin-left: 6px;
+  animation: spin-wheel 1s linear infinite;
+}
+
+@keyframes spin-wheel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

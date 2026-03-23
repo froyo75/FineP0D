@@ -1,0 +1,10 @@
+version: "3"
+agent:
+    authtoken: XXXXXXXXX
+tunnels:
+  app:
+    proto: http
+    addr: 8000
+  gradio:
+    proto: http
+    addr: 6666

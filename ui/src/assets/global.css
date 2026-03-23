@@ -1,0 +1,22 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+html.dark, html.dark body {
+  background-color: #18181c;
+  color: #ffffffd9;
+}
+
+html:not(.dark), html:not(.dark) body {
+  background-color: #ffffff;
+  color: #333;
+}
+
+#app {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
